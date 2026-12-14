@@ -33,3 +33,21 @@ Open index.html in a browser with network access. The GitHub Contents API and ra
 3. Add a historical timeline based on normalized, source-backed dates.
 4. Add a permissions-aware original-source preservation workflow.
 5. Integrate the Atlas into an approved ScrollVerse route after a deployment target and origin policy are selected.
+
+
+## Research layers added in v2
+
+- **Geographic Atlas:** plots only curated records whose domain review is complete, whose coordinates have an HTTPS coordinate-source reference, declared precision, valid latitude/longitude, and no sensitive-location flag. This is an equirectangular reference plot, not a navigational basemap. No location is inferred from a publisher address, title, or ingestion record.
+- **Historical timeline:** displays source-backed event/publication dates separately from later revision-history entries. Collection timestamps are not substituted for event dates.
+- **Evidence comparison:** compares individual claims, independence assessments, and competing explanations from reviewed discovery records. Repeated derivative coverage is not independent corroboration.
+- **Pyramid crosswalk:** reads five located references while preserving artifact-state distinctions and source repository identity.
+- **AURELLION bridge:** includes a read-only integration contract. It is design-ready, not connected; no endpoint or credential has been assumed.
+
+## Curated discovery data
+
+The curated index is [discoveries/index.json](../discoveries/index.json). It currently contains zero reviewed records. That empty state is intentional: source leads are not promoted automatically. Populate it only with records validated against [DISCOVERY-RECORD.schema.json](../DISCOVERY-RECORD.schema.json).
+
+Coordinate fields now support a coordinate-specific source reference, georeferencing method, and recorded-at timestamp. A coordinate without its own provenance is not map-eligible.
+
+The source registry includes additional manual-review-only UAP, Indigenous-serving, museum, religious manuscript/text, and psychical-research entry points. They are not scraped automatically. Sacred or community-held knowledge requires permission and protocol; restricted locations remain undisplayed.
+

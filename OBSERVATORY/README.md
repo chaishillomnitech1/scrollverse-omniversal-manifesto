@@ -82,7 +82,15 @@ Daily automated source-lead accessions are preserved on the separate [Observator
 
 ## Observatory Atlas
 
-The dependency-free Atlas interface is in [atlas/](./atlas/). It loads the newest dated accession from the `automation/observatory-daily-ingest` branch through the GitHub Contents API, and provides six-domain counts, text search, source-class and publication-year filters, pagination, source lineage, and collection diagnostics. It deliberately does not infer geographic origin, corroboration, or truth from source leads. A dedicated [GitHub Pages workflow](../.github/workflows/publish-observatory-atlas.yml) publishes only this directory; publication is not considered live until its deployment run succeeds.
+The dependency-free Atlas interface is in [atlas/](./atlas/). It loads the newest dated accession from the `automation/observatory-daily-ingest` branch through the GitHub Contents API, and provides six-domain counts, text search, source-class and publication-year filters, pagination, source lineage, and collection diagnostics. It deliberately does not infer geographic origin, corroboration, or truth from source leads. A dedicated [GitHub Pages workflow](../.github/workflows/publish-observatory-atlas.yml) publishes only this directory. The repository currently has Pages disabled, and the connected GitHub integration cannot create the Pages site (GitHub returned `Resource not accessible by integration`). A repository administrator must make the one-time Pages setup: Settings → Pages → Build and deployment → Source: GitHub Actions. Then run the workflow manually from Actions. After that, Atlas-directory pushes publish automatically. Until a deployment run succeeds, the Atlas is merged source code but not a live website.
+
+## Research layers and integrations
+
+The Atlas now includes a source-backed geographic plot, historical timeline, claim-level evidence comparison, five-record digital-pyramid crosswalk, and an AURELLION read-only research contract. The curated discovery index is [discoveries/index.json](./discoveries/index.json); it intentionally starts empty. Map eligibility requires completed domain review, valid coordinates, a direct coordinate-source reference, declared precision, and a non-sensitive location. Event/publication dates are kept separate from ingestion timestamps and later revisions.
+
+Expanded manual-review sources are recorded in [SOURCES.json](./SOURCES.json). No automated extraction is enabled for Indigenous/community-held, sacred, religious archive, or psychical-research materials. Access and cultural protocols take precedence.
+
+AURELLION integration is **DESIGN_READY_NOT_CONNECTED**. The contract allows only approved read operations and denies canonical writes, promotions, private-source access, and secret retrieval. A server-side adapter requires a confirmed endpoint and least-privilege credential; none is assumed or embedded.
 
 ## Existing ScrollVerse artifacts
 

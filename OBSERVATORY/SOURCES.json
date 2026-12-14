@@ -1,6 +1,6 @@
 {
-  "registry_version": "1.0.0",
-  "updated_on": "2026-11-16",
+  "registry_version": "1.1.0",
+  "updated_on": "2026-12-14",
   "policy": "Only explicitly registered HTTPS sources are fetched. Feeds surface leads; they do not establish truth. Feed items retain source links and metadata; copyrighted article bodies are not copied.",
   "feeds": [
     {
@@ -178,7 +178,112 @@
       "fetch_mode": "manual_review_only",
       "enabled": false,
       "reason": "Automated fetch returned HTTP 403 Forbidden from GitHub Actions. Retain as an official institutional reference; community-held Indigenous knowledge still requires permission-based sourcing."
+    },
+    {
+      "id": "nara-ufo-records",
+      "name": "US National Archives — Unidentified Flying Objects records",
+      "url": "https://www.archives.gov/research/military/air-force/ufos",
+      "domains": [
+        "uap_disclosure"
+      ],
+      "fetch_mode": "manual_review_only",
+      "enabled": false,
+      "reason": "Official archival collection entry point. Manual review only until an approved, stable feed or API is validated."
+    },
+    {
+      "id": "loc-indigenous",
+      "name": "Library of Congress — Indigenous Peoples collections",
+      "url": "https://www.loc.gov/collections/",
+      "domains": [
+        "ancient_civilizations",
+        "religious_developments"
+      ],
+      "fetch_mode": "manual_review_only",
+      "enabled": false,
+      "reason": "Collection discovery entry point; individual collection records require item-level provenance and rights review."
+    },
+    {
+      "id": "met-ancient-near-east",
+      "name": "The Metropolitan Museum of Art — Collection",
+      "url": "https://www.metmuseum.org/art/collection",
+      "domains": [
+        "ancient_civilizations",
+        "religious_developments"
+      ],
+      "fetch_mode": "manual_review_only",
+      "enabled": false,
+      "reason": "Object-level catalog records are preferred over broad homepage scraping; preserve accession numbers and cultural attribution."
+    },
+    {
+      "id": "penn-museum",
+      "name": "Penn Museum — Collections",
+      "url": "https://www.penn.museum/collections",
+      "domains": [
+        "ancient_civilizations"
+      ],
+      "fetch_mode": "manual_review_only",
+      "enabled": false,
+      "reason": "Institutional collection entry point; record object-level catalog identifiers and provenance."
+    },
+    {
+      "id": "vatican-library",
+      "name": "Vatican Apostolic Library",
+      "url": "https://www.vaticanlibrary.va/",
+      "domains": [
+        "religious_developments",
+        "ancient_civilizations"
+      ],
+      "fetch_mode": "manual_review_only",
+      "enabled": false,
+      "reason": "Manuscript and archival reference; individual items require catalog-level citation and access review."
+    },
+    {
+      "id": "sefaria-library",
+      "name": "Sefaria Library",
+      "url": "https://www.sefaria.org/texts",
+      "domains": [
+        "religious_developments"
+      ],
+      "fetch_mode": "manual_review_only",
+      "enabled": false,
+      "reason": "Text library entry point. Cite specific text, edition, translator, and version; respect platform terms."
+    },
+    {
+      "id": "buddhist-digital-resource-center",
+      "name": "Buddhist Digital Resource Center",
+      "url": "https://www.bdrc.io/",
+      "domains": [
+        "religious_developments",
+        "ancient_civilizations"
+      ],
+      "fetch_mode": "manual_review_only",
+      "enabled": false,
+      "reason": "Specialist Buddhist textual and cultural archive; item-level metadata and access conditions required."
+    },
+    {
+      "id": "society-psychical-research",
+      "name": "Society for Psychical Research",
+      "url": "https://www.spr.ac.uk/",
+      "domains": [
+        "unexplained_phenomena",
+        "consciousness_intelligence"
+      ],
+      "fetch_mode": "manual_review_only",
+      "enabled": false,
+      "reason": "Historical and contemporary psychical-research material; treat reports as research records, not automatic validation."
+    },
+    {
+      "id": "rhine-research-center",
+      "name": "Rhine Research Center",
+      "url": "https://www.rhineonline.org/",
+      "domains": [
+        "unexplained_phenomena",
+        "consciousness_intelligence"
+      ],
+      "fetch_mode": "manual_review_only",
+      "enabled": false,
+      "reason": "Parapsychology research and archival entry point; assess methods, replication, and competing explanations claim by claim."
     }
   ],
-  "coverage_note": "Initial feed coverage is intentionally stronger for astronomy, science, research preprints, history, religion and AI. UAP official pages are tracked as human-review sources pending a verified feed/API. Paranormal, cryptid, Indigenous and local oral-history records require carefully sourced, consent-aware accessions rather than automated truth-ranking."
+  "coverage_note": "Expanded manual-review source map includes national UAP archives, Indigenous-serving institutions, museum and manuscript collections, religious text repositories, and psychical-research archives. These are source discovery entry points, not blanket endorsements. No restricted Indigenous or sacred knowledge is automated; no new page scraping is enabled. Existing validated feeds remain unchanged."
 }
