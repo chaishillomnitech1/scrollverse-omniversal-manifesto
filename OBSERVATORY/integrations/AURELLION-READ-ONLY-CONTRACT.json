@@ -1,7 +1,7 @@
 {
   "contract_version": "1.0.0",
   "integration_name": "AURELLION Observatory Read-only Research Bridge",
-  "status": "DESIGN_READY_NOT_CONNECTED",
+  "status": "ALLOWLISTED_READ_ONLY_NOT_CONNECTED",
   "purpose": "Permit AURELLION to retrieve approved Observatory discovery metadata and source references without modifying canonical records.",
   "access_mode": "read_only",
   "allowed_operations": [
@@ -28,5 +28,10 @@
   "audit": "Log caller, timestamp, requested accession, decision, and response digest without logging secrets or unnecessary personal data.",
   "failure_behavior": "Fail closed on authentication, authorization, schema, or provenance failure. Return explicit unavailable/denied states; never synthesize records.",
   "source_permissions": "Respect source licenses, robots/access terms, consent, cultural protocols, copyright, privacy, and geographic safety restrictions.",
-  "next_step": "Implement a server-side adapter only after the AURELLION service endpoint, authentication mechanism, approved hosting environment, and credential scope are explicitly confirmed."
+  "next_step": "Implement a server-side adapter only after the AURELLION service endpoint, authentication mechanism, approved hosting environment, and credential scope are explicitly confirmed.",
+  "aurellion_repository": "https://github.com/chaishillomnitech1/scrollverse-ai-legion",
+  "adapter_location": "agents/aurellion/runtime/github_source.py",
+  "allowlist_location": "agents/aurellion/knowledge/github-public-allowlist.json",
+  "authorized_repo_ref": "chaishillomnitech1/scrollverse-omniversal-manifesto@main",
+  "connection_status": "Public repository and narrow path scope are merged into AURELLION's allowlist. A live host-side call still requires an injected least-privilege token and configured service endpoint."
 }
