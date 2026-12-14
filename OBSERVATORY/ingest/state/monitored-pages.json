@@ -1,13 +1,13 @@
 {
   "nasa-uap-study": {
-    "content_sha256": "3a2f8ab1df1ef8e99eb705d87aaf1e321db2396e6040f0b623816735684e357e",
-    "last_checked_utc": "2026-12-14T23:58:31Z",
+    "content_sha256": "420a98f48f3cd0a3b7d04a387956544d5ec4fef52f61a0e1fe783a49f61fe527",
+    "last_checked_utc": "2026-12-14T23:59:18Z",
     "source_url": "https://science.nasa.gov/uap/",
     "title": "UAP - NASA Science"
   },
   "archaeology-institute": {
-    "content_sha256": "15c64543bad12c102fece42a0b2041c2babf17b6a208b091f7ccc07b059b3e81",
-    "last_checked_utc": "2026-12-14T23:58:32Z",
+    "content_sha256": "cae2c31087c247c8b7c6830716dad249aefe502bfa11158244a4477c2dd9d01e",
+    "last_checked_utc": "2026-12-14T23:59:20Z",
     "source_url": "https://archaeology.org/",
     "title": "Archaeology Magazine"
   }
