@@ -80,6 +80,10 @@ The scheduled collector and its human-review process are documented in [AUTOMATI
 
 Daily automated source-lead accessions are preserved on the separate [Observatory ingestion review branch](https://github.com/chaishillomnitech1/scrollverse-omniversal-manifesto/tree/automation/observatory-daily-ingest). Each lead remains unreviewed and unverified until a human curator inspects the underlying source.
 
+## Observatory Atlas
+
+The dependency-free Atlas interface is in [atlas/](./atlas/). It loads the newest dated accession from the `automation/observatory-daily-ingest` branch through the GitHub Contents API, and provides six-domain counts, text search, source-class and publication-year filters, pagination, source lineage, and collection diagnostics. It deliberately does not infer geographic origin, corroboration, or truth from source leads. A dedicated [GitHub Pages workflow](../.github/workflows/publish-observatory-atlas.yml) publishes only this directory; publication is not considered live until its deployment run succeeds.
+
 ## Existing ScrollVerse artifacts
 
 See [PYRAMID-AND-ARCHIVE-CROSSWALK.md](./PYRAMID-AND-ARCHIVE-CROSSWALK.md) for a first-pass inventory of existing digital-pyramid and archive references. Existing artifacts remain in their original repositories.
