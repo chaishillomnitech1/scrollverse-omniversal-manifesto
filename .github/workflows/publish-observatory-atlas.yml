@@ -1,0 +1,43 @@
+name: Publish Omniversal Knowledge Observatory Atlas
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "OBSERVATORY/atlas/**"
+      - ".github/workflows/publish-observatory-atlas.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: observatory-atlas-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Upload Atlas site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: OBSERVATORY/atlas
+
+      - name: Deploy Atlas
+        id: deployment
+        uses: actions/deploy-pages@v4
