@@ -90,7 +90,7 @@ The Atlas now includes a source-backed geographic plot, historical timeline, cla
 
 Expanded manual-review sources are recorded in [SOURCES.json](./SOURCES.json). No automated extraction is enabled for Indigenous/community-held, sacred, religious archive, or psychical-research materials. Access and cultural protocols take precedence.
 
-AURELLION integration is **DESIGN_READY_NOT_CONNECTED**. The contract allows only approved read operations and denies canonical writes, promotions, private-source access, and secret retrieval. A server-side adapter requires a confirmed endpoint and least-privilege credential; none is assumed or embedded.
+AURELLION integration is **ALLOWLISTED_READ_ONLY_NOT_CONNECTED**. Its existing GET-only GitHub adapter and public allowlist now include the Observatory repository with a narrow path scope and `main`-only ref. A live host-side call still requires a configured service endpoint and injected least-privilege credential; neither is assumed or embedded.
 
 ## Existing ScrollVerse artifacts
 
