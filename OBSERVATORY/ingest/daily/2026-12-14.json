@@ -1,10 +1,10 @@
 {
   "archive_id": "OKO-FEED-INGEST-2026-12-14",
-  "generated_at_utc": "2026-12-14T11:25:48Z",
+  "generated_at_utc": "2026-12-14T23:50:40Z",
   "collector_version": "1.0.0",
   "registry_version": "1.0.0",
   "record_type": "discovery_leads_not_verified_findings",
-  "lead_count": 491,
+  "lead_count": 592,
   "leads": [
     {
       "lead_id": "OKO-LEAD-A1B2E9F943A44C1A19F2",
@@ -2570,6 +2570,114 @@
       ],
       "first_seen_utc": "2026-12-14T11:25:44Z",
       "metadata_sha256": "d60c2fbca6ae6b8d53ea7b34c940addcfd102c3256d6e9aa2ae116572d5bdab4",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-99ED03A38A4330D0B2A5",
+      "title": "NASA Invites Media to Boeing’s Starliner Launch",
+      "source_url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+      "source_identifier": "https://www.nasa.gov/?post_type=press-release&p=1073269",
+      "published_raw": "Mon, 14 Dec 2026 21:57:22 +0000",
+      "creator_or_author": "Gerelle Q. Dodson",
+      "feed_id": "nasa-news",
+      "feed_name": "NASA News Releases",
+      "feed_url": "https://www.nasa.gov/news-release/feed/",
+      "source_class": "government_primary",
+      "domains": [
+        "cosmic_discoveries",
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:38Z",
+      "metadata_sha256": "99ed03a38a4330d0b2a5e80aa50a61d732ea893cdf1a20ce1d4fbf0f87a21ed3",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-A25C95BA397BAC3594A1",
+      "title": "Striking Findings From 2026",
+      "source_url": "https://www.pewresearch.org/short-reads/2026/12/14/striking-findings-from-2026/",
+      "source_identifier": "https://www.pewresearch.org/?post_type=short-read&p=779402",
+      "published_raw": "Mon, 14 Dec 2026 19:51:52 +0000",
+      "creator_or_author": "Beshay Sakla",
+      "feed_id": "pew-religion",
+      "feed_name": "Pew Research Center — Religion",
+      "feed_url": "https://www.pewresearch.org/topic/religion/feed/",
+      "source_class": "research_institution",
+      "domains": [
+        "religious_developments"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:39Z",
+      "metadata_sha256": "a25c95ba397bac3594a1a9f3bfd3421d3c75feedf23909528ae9dd49c1aa8147",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-0A22027F55C18E020FAC",
+      "title": "Cyclones Spinning in Opposite Directions",
+      "source_url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+      "source_identifier": "https://www.nasa.gov/?post_type=image-article&p=1073014",
+      "published_raw": "Mon, 14 Dec 2026 19:08:48 +0000",
+      "creator_or_author": "HQ Web Team",
+      "feed_id": "nasa-news",
+      "feed_name": "NASA News Releases",
+      "feed_url": "https://www.nasa.gov/news-release/feed/",
+      "source_class": "government_primary",
+      "domains": [
+        "cosmic_discoveries",
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:38Z",
+      "metadata_sha256": "0a22027f55c18e020face5bf6c1c3c225874a013eee8a78dfe3b3a3a67c41ed8",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-CB2F00A0746EADFE5411",
+      "title": "Religious Composition by Country, 2010-2020",
+      "source_url": "https://www.pewresearch.org/religion/feature/religious-composition-by-country-2010-2020-2/",
+      "source_identifier": "https://www.pewresearch.org/?post_type=feature&p=779620",
+      "published_raw": "Mon, 14 Dec 2026 17:50:08 +0000",
+      "creator_or_author": "Justine Coleman",
+      "feed_id": "pew-religion",
+      "feed_name": "Pew Research Center — Religion",
+      "feed_url": "https://www.pewresearch.org/topic/religion/feed/",
+      "source_class": "research_institution",
+      "domains": [
+        "religious_developments"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:39Z",
+      "metadata_sha256": "cb2f00a0746eadfe541114619a5eaa0c06b83a933f71f8da3d6b9510b67661c4",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-72D30C5E4CC6B4BEC547",
+      "title": "NASA Data to Discovery Challenge",
+      "source_url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
+      "source_identifier": "https://www.nasa.gov/?p=1072873",
+      "published_raw": "Mon, 14 Dec 2026 14:44:48 +0000",
+      "creator_or_author": "Bailey Light",
+      "feed_id": "nasa-news",
+      "feed_name": "NASA News Releases",
+      "feed_url": "https://www.nasa.gov/news-release/feed/",
+      "source_class": "government_primary",
+      "domains": [
+        "cosmic_discoveries",
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:38Z",
+      "metadata_sha256": "72d30c5e4cc6b4bec5470b6757e1966f8e629a25988ca9897156b6dade23b47f",
       "discovery_state": "SOURCE_LOCATED",
       "review_state": "UNREVIEWED",
       "truth_assessment": "NOT_ASSESSED",
@@ -8395,6 +8503,2022 @@
       "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
     },
     {
+      "lead_id": "OKO-LEAD-5029E132293D0CCA2A0B",
+      "title": "M 3.2 - 75 km W of Petrolia, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478336",
+      "source_identifier": "urn:earthquake-usgs-gov:nc:75478336",
+      "published_raw": "2026-12-14T23:42:26.401Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "5029e132293d0cca2a0bf87737d9b5c217a6cbfb5ff4d1739a35f3c1645428cc",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-101FE37549A6B0E3355D",
+      "title": "M 2.1 - 58 km SE of Denali National Park, Alaska",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yssucc",
+      "source_identifier": "urn:earthquake-usgs-gov:ak:a2026yssucc",
+      "published_raw": "2026-12-14T23:38:15.032Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "101fe37549a6b0e3355d40b9650b74bc910243d72653950444ed53b6b28be9bd",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-0572FDEA5A7359E9FB27",
+      "title": "M 1.0 - 10 km SW of Idyllwild, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41590224",
+      "source_identifier": "urn:earthquake-usgs-gov:ci:41590224",
+      "published_raw": "2026-12-14T23:09:44.717Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "0572fdea5a7359e9fb27791276b0ea0f867b7079bb52a656d342bcde545b8bbe",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-503142D88A1E7B30A3BE",
+      "title": "M 2.7 - 58 km ESE of King Salmon, Alaska",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysrkdg",
+      "source_identifier": "urn:earthquake-usgs-gov:ak:a2026ysrkdg",
+      "published_raw": "2026-12-14T22:58:14.406Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "503142d88a1e7b30a3bedf732631773cc92c18b059830a2265392ade0b7327b1",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-F36B4E151482C0659552",
+      "title": "M 2.5 - 55 km E of Pedro Bay, Alaska",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysrfpj",
+      "source_identifier": "urn:earthquake-usgs-gov:ak:a2026ysrfpj",
+      "published_raw": "2026-12-14T22:50:50.031Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "f36b4e151482c065955211acbeaab998fb531e9244954f06dbdf091603e0650c",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-6138ECFE565CC7D93DA0",
+      "title": "M 1.9 - 52 km N of Sutton-Alpine, Alaska",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysqoat",
+      "source_identifier": "urn:earthquake-usgs-gov:ak:a2026ysqoat",
+      "published_raw": "2026-12-14T22:29:34.743Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "6138ecfe565cc7d93da0cc571aa7a3f6166c5f0441828b87dcc3e9803172785a",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-E48DBD8EE8A8277C3DCC",
+      "title": "M 1.7 - 7 km SSW of Holtville, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41590208",
+      "source_identifier": "urn:earthquake-usgs-gov:ci:41590208",
+      "published_raw": "2026-12-14T22:28:28.281Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "e48dbd8ee8a8277c3dccdf48854eb4042bdce730722d6472f8704394a515340a",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-EA177CEDD5313B6BB3A9",
+      "title": "M 1.4 - 18 km N of Indio, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41590200",
+      "source_identifier": "urn:earthquake-usgs-gov:ci:41590200",
+      "published_raw": "2026-12-14T22:18:27.642Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "ea177cedd5313b6bb3a962bc5e72177da8a648538fc52d91c46842d749f6e47a",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-4CCC382E385FF8C80855",
+      "title": "M 2.6 - 7 km WSW of Pāhala, Hawaii",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75084752",
+      "source_identifier": "urn:earthquake-usgs-gov:hv:75084752",
+      "published_raw": "2026-12-14T22:13:46.840Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "4ccc382e385ff8c808553bd9147cd18d5975877932363f167bd2f536a69c56b3",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-23614A33AB6C784280FE",
+      "title": "M 1.0 - 11 km N of Hebgen Lake Estates, Montana",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80167746",
+      "source_identifier": "urn:earthquake-usgs-gov:uu:80167746",
+      "published_raw": "2026-12-14T22:11:04.630Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "23614a33ab6c784280fe92bed8731507ec7184b6ad3784451ab0acf64ea634d6",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-E4FA8A07AB5AE4C57B43",
+      "title": "M 1.1 - 5 km W of Cobb, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478316",
+      "source_identifier": "urn:earthquake-usgs-gov:nc:75478316",
+      "published_raw": "2026-12-14T21:59:20.209Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "e4fa8a07ab5ae4c57b43f207f752c955bb2cc114eec2fe7c696185343625591d",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-5594C8ACAB78A3EB3674",
+      "title": "M 0.8 - 5 km W of Cobb, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478306",
+      "source_identifier": "urn:earthquake-usgs-gov:nc:75478306",
+      "published_raw": "2026-12-14T21:55:55.150Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "5594c8acab78a3eb367480ba1c1e061f42e50a00fd90aa8cb0acccb182ad2395",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-D4CF0E02D32AE66CE5C0",
+      "title": "M 1.2 - 7 km SW of Fayette, Utah",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80167756",
+      "source_identifier": "urn:earthquake-usgs-gov:uu:80167756",
+      "published_raw": "2026-12-14T21:54:25.870Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "d4cf0e02d32ae66ce5c0b330a6d9fe1bc093e7bffff6fbc851b8962d8490fc16",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-EA73B72C48DFDD39C207",
+      "title": "M 1.0 - 3 km WNW of Borrego Springs, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41590184",
+      "source_identifier": "urn:earthquake-usgs-gov:ci:41590184",
+      "published_raw": "2026-12-14T21:54:17.714Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "ea73b72c48dfdd39c207aa11dd36186f5e1f4188b2401f7cac2b2f991fff1b44",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-FE3F47D17259D07A171B",
+      "title": "M 3.3 - Rat Islands, Aleutian Islands, Alaska",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysoxxw",
+      "source_identifier": "urn:earthquake-usgs-gov:ak:a2026ysoxxw",
+      "published_raw": "2026-12-14T21:47:45.257Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "fe3f47d17259d07a171bc9c56dc92de3ea2df5496febcda04c0eb00e2ffe1317",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-83B6059745304D1E8FEF",
+      "title": "M 2.2 - 10 km E of Pāhala, Hawaii",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75084587",
+      "source_identifier": "urn:earthquake-usgs-gov:hv:75084587",
+      "published_raw": "2026-12-14T21:46:45.040Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "83b6059745304d1e8fef5a2d673385869a967bd3cbd09f4836d7f1564dd197e7",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-90E2C954758B5E37196F",
+      "title": "M 1.3 - 2 km N of Loma Linda, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci10262686",
+      "source_identifier": "urn:earthquake-usgs-gov:ci:10262686",
+      "published_raw": "2026-12-14T21:44:14.966Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "90e2c954758b5e37196f4ea46e9153f0abda9d35acf0cee39ca31221da88d572",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-EACB14C547C77D077F7F",
+      "title": "M 2.0 - 10 km ESE of Pāhala, Hawaii",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75084737",
+      "source_identifier": "urn:earthquake-usgs-gov:hv:75084737",
+      "published_raw": "2026-12-14T21:40:30.130Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "eacb14c547c77d077f7f78a49492370daa0625acb783f38399354527a142d862",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-8D14017718BAFE382D51",
+      "title": "M 1.3 - 7 km SW of Holtville, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41590176",
+      "source_identifier": "urn:earthquake-usgs-gov:ci:41590176",
+      "published_raw": "2026-12-14T21:39:56.288Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "8d14017718bafe382d51f40867cbaae54dc919db1cf0517f8acb35614666fee8",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-18CD27310CCD4D549CB8",
+      "title": "M 1.9 - 44 km WNW of Rampart, Alaska",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysowmu",
+      "source_identifier": "urn:earthquake-usgs-gov:ak:a2026ysowmu",
+      "published_raw": "2026-12-14T21:39:18.741Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "18cd27310ccd4d549cb86c387be003c43e3e7a20ffab941b87099ab7f5661138",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-C311DA13C8347DEDDA16",
+      "title": "M 1.9 - 9 km NNW of Minto, Alaska",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysjjis",
+      "source_identifier": "urn:earthquake-usgs-gov:ak:a2026ysjjis",
+      "published_raw": "2026-12-14T21:39:00.716Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "c311da13c8347dedda16a3e1eebbeb2022ff5ab25148ed1eeb644526066903cb",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-A0CBD739AA69DA71796F",
+      "title": "M 0.8 - 7 km NW of The Geysers, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478301",
+      "source_identifier": "urn:earthquake-usgs-gov:nc:75478301",
+      "published_raw": "2026-12-14T21:33:10.105Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "a0cbd739aa69da71796f9cc866a710fe4143d84c82251d8227ca6f7c248b1b6c",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-EB221DEC0A330E5152E3",
+      "title": "M 0.8 - 7 km NW of The Geysers, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478296",
+      "source_identifier": "urn:earthquake-usgs-gov:nc:75478296",
+      "published_raw": "2026-12-14T21:32:49.832Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "eb221dec0a330e5152e327dc7fefaec89f840fca572c7783d4e69569cf577c26",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-4AD241AD8474D3A59339",
+      "title": "M 2.0 - 26 km N of Fishhook, Alaska",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysooti",
+      "source_identifier": "urn:earthquake-usgs-gov:ak:a2026ysooti",
+      "published_raw": "2026-12-14T21:30:34.596Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "4ad241ad8474d3a5933907e5c31a2071d7792ed7d74464c76ed7d7da7eaec6c8",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-C196E96C37267E3B8D15",
+      "title": "M 1.3 - 2 km N of Loma Linda, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41589992",
+      "source_identifier": "urn:earthquake-usgs-gov:ci:41589992",
+      "published_raw": "2026-12-14T21:24:47.602Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "c196e96c37267e3b8d15738c3e63347012540dcaf7b7059df4cff644514b6c92",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-5F8A82AD27D625A97B7D",
+      "title": "M 2.9 - 22 km N of Pilot Point, Alaska",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysofpz",
+      "source_identifier": "urn:earthquake-usgs-gov:ak:a2026ysofpz",
+      "published_raw": "2026-12-14T21:22:44.523Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "5f8a82ad27d625a97b7d66dc44baa0144659be03edb6ed5cfa700b9c500b34df",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-A170276118425E60DB6B",
+      "title": "M 4.8 - Mid-Indian Ridge",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u66z",
+      "source_identifier": "urn:earthquake-usgs-gov:us:7000u66z",
+      "published_raw": "2026-12-14T21:21:03.040Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "a170276118425e60db6ba433fb92a09fa8ece7ad1d4f3ac6227724a488d66ef1",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-75763A7A3162C4BF9EEA",
+      "title": "M 4.5 - east of the Kuril Islands",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u66t",
+      "source_identifier": "urn:earthquake-usgs-gov:us:7000u66t",
+      "published_raw": "2026-12-14T21:07:11.040Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "75763a7a3162c4bf9eeaae6158c293080bac4142851152cea102de19382f8048",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-D8FE7BDC18155B72367F",
+      "title": "M 1.1 - 3 km S of Cobb, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478281",
+      "source_identifier": "urn:earthquake-usgs-gov:nc:75478281",
+      "published_raw": "2026-12-14T21:02:34.694Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "d8fe7bdc18155b72367f2d3245cd8caeb87decacc197d6070c99856d7d168f16",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-BBA736392809BFD2B8D1",
+      "title": "M 0.7 - 9 km NW of The Geysers, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478271",
+      "source_identifier": "urn:earthquake-usgs-gov:nc:75478271",
+      "published_raw": "2026-12-14T20:50:00.538Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "bba736392809bfd2b8d1382f0ce55347413f9e8e3e2897ff16f9b597cc3ac8f4",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-6257E59532FC42AEE19A",
+      "title": "M 3.2 - 102 km N of San Antonio, Puerto Rico",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541588",
+      "source_identifier": "urn:earthquake-usgs-gov:pr:71541588",
+      "published_raw": "2026-12-14T20:48:21.040Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "6257e59532fc42aee19a222fac0f073de71b6d83e9a39c65b3a594342092fe10",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-A4BC45DCE24577BBE6F3",
+      "title": "M 1.7 Explosion - 9 km ESE of Sparks, Nevada",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928197",
+      "source_identifier": "urn:earthquake-usgs-gov:nn:00928197",
+      "published_raw": "2026-12-14T20:47:56.000Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "a4bc45dce24577bbe6f30bcd44f8301fc1e6e747afa578995b0efa1a1442f020",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-DA44EF31F6259A65F6E7",
+      "title": "M 1.8 - 76 km NE of Tonopah, Nevada",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928196",
+      "source_identifier": "urn:earthquake-usgs-gov:nn:00928196",
+      "published_raw": "2026-12-14T20:44:51.452Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "da44ef31f6259a65f6e72f40e5e2da6f6987ef7a90d6902decc8f64548c25d46",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-6D21BD642A59AF8E75E4",
+      "title": "M 1.0 - 14 km NE of Milford, Utah",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80167751",
+      "source_identifier": "urn:earthquake-usgs-gov:uu:80167751",
+      "published_raw": "2026-12-14T20:42:04.850Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "6d21bd642a59af8e75e4feca5c38ef21b2063aa59af7c5d8973138338820bae5",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-99317E6D80EE798AD5BB",
+      "title": "M 3.2 - 49 km SSW of Beaver, Alaska",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yskdsy",
+      "source_identifier": "urn:earthquake-usgs-gov:ak:a2026yskdsy",
+      "published_raw": "2026-12-14T20:41:36.040Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "99317e6d80ee798ad5bb854d6774d5340db1500dc66de9579ccb65cc3081698f",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-3A8935BDDC164F892FF9",
+      "title": "M 1.3 - 8 km W of Cobb, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478256",
+      "source_identifier": "urn:earthquake-usgs-gov:nc:75478256",
+      "published_raw": "2026-12-14T20:37:34.707Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "3a8935bddc164f892ff930c34ce03ec6009edfd1ed4d0010f03fd713944c5043",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-D3D4AAB770B7B7EE13A6",
+      "title": "M 2.2 - 88 km NW of Yakutat, Alaska",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysmqtd",
+      "source_identifier": "urn:earthquake-usgs-gov:ak:a2026ysmqtd",
+      "published_raw": "2026-12-14T20:32:35.131Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "d3d4aab770b7b7ee13a62f1ab7681362dd749625c2bf4ab00bcbe61c96c4768c",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-54C9AD2218541E7C5814",
+      "title": "M 2.7 - 61 km SE of Kokhanok, Alaska",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysdpdl",
+      "source_identifier": "urn:earthquake-usgs-gov:ak:a2026ysdpdl",
+      "published_raw": "2026-12-14T20:30:33.040Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "54c9ad2218541e7c5814eec43072c71fc01aba2b3f03845fea7fe4323933de18",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-88B4E6D7EF48491DE2F2",
+      "title": "M 1.0 - 7 km NW of The Geysers, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478251",
+      "source_identifier": "urn:earthquake-usgs-gov:nc:75478251",
+      "published_raw": "2026-12-14T20:12:00.453Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "88b4e6d7ef48491de2f241857e862f72b60a3def06e2bb9372cd6db4f962532c",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-6C9228F1C9AF84CB1B3E",
+      "title": "M 2.3 - 1 km NNE of Vallejo, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478241",
+      "source_identifier": "urn:earthquake-usgs-gov:nc:75478241",
+      "published_raw": "2026-12-14T20:07:23.914Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "6c9228f1c9af84cb1b3e8d0769ea2089b196d4c0203ba77fc14aa8e7eb71e5da",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-F7C21DB07CA987CA8087",
+      "title": "M 0.3 - 4 km WSW of Anza, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41590136",
+      "source_identifier": "urn:earthquake-usgs-gov:ci:41590136",
+      "published_raw": "2026-12-14T19:59:14.235Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "f7c21db07ca987ca80870a89554fcc067f554afeeef2b4507b2c90cbe276e943",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-F53BEDFBAC0D7FA00D47",
+      "title": "M 1.7 - 5 km E of Calimesa, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41590096",
+      "source_identifier": "urn:earthquake-usgs-gov:ci:41590096",
+      "published_raw": "2026-12-14T19:51:34.410Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "f53bedfbac0d7fa00d473d41531caccf4cb758b1b851fa6487ca04f935d25d32",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-141CBB03D0CB743E824F",
+      "title": "M 0.7 - 8 km NW of The Geysers, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478246",
+      "source_identifier": "urn:earthquake-usgs-gov:nc:75478246",
+      "published_raw": "2026-12-14T19:50:24.243Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "141cbb03d0cb743e824fc5dc2f13d34810db61619603df99622acdb111aed57c",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-9C7ABD94653083D4B477",
+      "title": "M 2.2 - 50 km SSE of Denali National Park, Alaska",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yskzhd",
+      "source_identifier": "urn:earthquake-usgs-gov:ak:a2026yskzhd",
+      "published_raw": "2026-12-14T19:44:14.489Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "9c7abd94653083d4b477b72e646d2da7f660dae0cd771695b9803b057bf1e2cf",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-A1462F2086705970473B",
+      "title": "M 1.0 - 7 km WNW of Cobb, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478236",
+      "source_identifier": "urn:earthquake-usgs-gov:nc:75478236",
+      "published_raw": "2026-12-14T19:37:45.257Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "a1462f2086705970473b9a30b5b9774b9b5c9faedfff1543defe3dd3e198ce47",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-ADFD2A55E082C22DAF84",
+      "title": "M 2.4 - 65 km SW of Alberto Oviedo Mota, B.C., MX",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41590104",
+      "source_identifier": "urn:earthquake-usgs-gov:ci:41590104",
+      "published_raw": "2026-12-14T19:37:31.960Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "adfd2a55e082c22daf84255578e38c213e7116a251841fcc887f07331ad503af",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-9356F3F18B79C2BB3ED4",
+      "title": "M 1.7 - 76 km NE of Tonopah, Nevada",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928192",
+      "source_identifier": "urn:earthquake-usgs-gov:nn:00928192",
+      "published_raw": "2026-12-14T19:12:17.066Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "9356f3f18b79c2bb3ed4c0bb5ef611f241e9046febd6c678c38d1488c9063e80",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-D6107FFF816A105CC7A5",
+      "title": "M 0.9 - 8 km NW of The Geysers, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478226",
+      "source_identifier": "urn:earthquake-usgs-gov:nc:75478226",
+      "published_raw": "2026-12-14T19:10:31.129Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "d6107fff816a105cc7a5da9f9d22d435adca591231bcb968ff3f61be5d014012",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-FAA874DFE434E162047F",
+      "title": "M 1.1 - 14 km W of Skokomish, Washington",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714148742",
+      "source_identifier": "urn:earthquake-usgs-gov:uw:714148742",
+      "published_raw": "2026-12-14T18:55:19.750Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "faa874dfe434e162047fb48d8ffea1cffa97f87cb2b0b52bac215174c62f835c",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-1568D052EE57280166FE",
+      "title": "M 1.4 - 13 km NE of Coso Junction, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41590088",
+      "source_identifier": "urn:earthquake-usgs-gov:ci:41590088",
+      "published_raw": "2026-12-14T18:43:03.359Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "1568d052ee57280166feda49c500f9257d3230d282b74bb0c633bd2a55457e27",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-C81A85C1D81035536595",
+      "title": "M 1.2 - 42 km W of Hebgen Lake Estates, Montana",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/mb90221248",
+      "source_identifier": "urn:earthquake-usgs-gov:mb:90221248",
+      "published_raw": "2026-12-14T18:25:47.470Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "c81a85c1d81035536595df324cdf55190efc93abe5f048a2815543436da1ee2e",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-A67543EFA5FAA9754EC9",
+      "title": "M 0.8 - 6 km WSW of Hebgen Lake Estates, Montana",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/mb90221243",
+      "source_identifier": "urn:earthquake-usgs-gov:mb:90221243",
+      "published_raw": "2026-12-14T18:19:47.000Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "a67543efa5faa9754ec964891448ae20cccefc73e43e5ba2d8cfb3bc42eb598c",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-F619876AA9085D14FDE9",
+      "title": "M 2.0 - 37 km S of Manley Hot Springs, Alaska",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yshstf",
+      "source_identifier": "urn:earthquake-usgs-gov:ak:a2026yshstf",
+      "published_raw": "2026-12-14T18:10:29.693Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "f619876aa9085d14fde92cd8b7af76e4bd0c722ad3af74e419f9bdac5d8e567d",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-3E39D14D4EF03FC792DA",
+      "title": "M 2.1 - 34 km S of Manley Hot Springs, Alaska",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yshotq",
+      "source_identifier": "urn:earthquake-usgs-gov:ak:a2026yshotq",
+      "published_raw": "2026-12-14T18:09:01.115Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "3e39d14d4ef03fc792dafe632bcf9cb661daf0b1f7351381ca1d67a20c20ddb4",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-2CD46F2CF7167189BBAC",
+      "title": "M 2.2 - 37 km SSW of Manley Hot Springs, Alaska",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yshqsz",
+      "source_identifier": "urn:earthquake-usgs-gov:ak:a2026yshqsz",
+      "published_raw": "2026-12-14T18:03:02.382Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "2cd46f2cf7167189bbac24a3baf7fe6e3bbe2c67eb56ebcff170f17ae1758236",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-5D73A9FB4A831924EA18",
+      "title": "M 2.2 - 23 km N of Tierras Nuevas Poniente, Puerto Rico",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541583",
+      "source_identifier": "urn:earthquake-usgs-gov:pr:71541583",
+      "published_raw": "2026-12-14T18:02:09.200Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "5d73a9fb4a831924ea18c4eefb614acc6cc19205f07c5e684d0995b664ddbc1e",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-66D2AA7C60CF7E4F8E52",
+      "title": "M 2.2 - 54 km ENE of Whittier, Alaska",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yshjcv",
+      "source_identifier": "urn:earthquake-usgs-gov:ak:a2026yshjcv",
+      "published_raw": "2026-12-14T17:54:44.696Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "66d2aa7c60cf7e4f8e52cdc7bb4ad6bdfc5279d84e7da91a286687d0dc1f5f45",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-904E2C5F94EBE17551ED",
+      "title": "M 1.6 - 58 km NE of Beatty, Nevada",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928185",
+      "source_identifier": "urn:earthquake-usgs-gov:nn:00928185",
+      "published_raw": "2026-12-14T17:45:50.272Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "904e2c5f94ebe17551ed56e2abbbe1d0df1a5b61dbb92afa2b3a71e4ee78afdd",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-D8348817CD21A80A0B4E",
+      "title": "M 0.4 - 9 km NW of The Geysers, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478216",
+      "source_identifier": "urn:earthquake-usgs-gov:nc:75478216",
+      "published_raw": "2026-12-14T17:37:05.440Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "d8348817cd21a80a0b4e186bad38bf59925b682721d2b9b4cff0fdc2daf98a4f",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-801D21A6DFDBE69FE6E0",
+      "title": "M 1.0 - 9 km SE of Valle Vista, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41590056",
+      "source_identifier": "urn:earthquake-usgs-gov:ci:41590056",
+      "published_raw": "2026-12-14T17:35:53.451Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "801d21a6dfdbe69fe6e030bee9382e6a81f9e53b6c79a051f182152792bd5241",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-5EC85F753838C98FB194",
+      "title": "M 2.9 - 190 km S of False Pass, Alaska",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysbiiu",
+      "source_identifier": "urn:earthquake-usgs-gov:ak:a2026ysbiiu",
+      "published_raw": "2026-12-14T17:22:46.422Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "5ec85f753838c98fb19422cafaf2b6ba378df9c6932f8e2061680b494bad3afb",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-D79AE10074A5978AF540",
+      "title": "M 2.1 - 25 km WSW of Anchorage, Alaska",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysggdw",
+      "source_identifier": "urn:earthquake-usgs-gov:ak:a2026ysggdw",
+      "published_raw": "2026-12-14T17:20:34.679Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "d79ae10074a5978af5400aba47ca3d0c4415d13d3b0de3db31754178b0c2bf7a",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-BC8BA1FEF69D9B48ED22",
+      "title": "M 1.3 - 14 km WSW of Stanton, Texas",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026yobihe",
+      "source_identifier": "urn:earthquake-usgs-gov:tx:2026yobihe",
+      "published_raw": "2026-12-14T16:56:57.378Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "bc8ba1fef69d9b48ed2253bf0c9e7a971130c7c53a422a971c5a9a9954e45b29",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-447B37AB1A873A6F6D3F",
+      "title": "M 1.1 - 7 km NW of The Geysers, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478206",
+      "source_identifier": "urn:earthquake-usgs-gov:nc:75478206",
+      "published_raw": "2026-12-14T16:54:10.178Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "447b37ab1a873a6f6d3f65c9e620a6db70cfdd473c10b4577e4c1ce9b35f8dc0",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-E94560F23C4838C890BC",
+      "title": "M 2.2 - 49 km ENE of Susitna North, Alaska",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysfieu",
+      "source_identifier": "urn:earthquake-usgs-gov:ak:a2026ysfieu",
+      "published_raw": "2026-12-14T16:53:35.873Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "e94560f23c4838c890bcf93cf2b8175063a6d8696874cfddc11830b74dbbb9b4",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-7E3EA98EF4E8CEDBDB7F",
+      "title": "M 4.6 - Mariana Islands region",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u64m",
+      "source_identifier": "urn:earthquake-usgs-gov:us:7000u64m",
+      "published_raw": "2026-12-14T16:50:46.040Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "7e3ea98ef4e8cedbdb7fdd042a533e003c55534645435c7c3d09e6fdce08eb04",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-05293140D6713B2515CC",
+      "title": "M 1.0 - 6 km NW of The Geysers, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478201",
+      "source_identifier": "urn:earthquake-usgs-gov:nc:75478201",
+      "published_raw": "2026-12-14T16:50:20.072Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "05293140d6713b2515ccf5e7565d55dc17cca1988c71683c8de26dfa163aa9b2",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-3C3C9F01DC40DC6C2FF2",
+      "title": "M 1.2 - 8 km SE of Gardendale, Texas",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026ynwrdi",
+      "source_identifier": "urn:earthquake-usgs-gov:tx:2026ynwrdi",
+      "published_raw": "2026-12-14T16:50:09.686Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "3c3c9f01dc40dc6c2ff2eef57959c61d84471b19ff1a044a4e94d4d96ee61433",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-A36E377386A972D2B53F",
+      "title": "M 1.5 - 22 km ENE of Rampart, Alaska",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yseyqv",
+      "source_identifier": "urn:earthquake-usgs-gov:ak:a2026yseyqv",
+      "published_raw": "2026-12-14T16:41:44.945Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "a36e377386a972d2b53f036f90452f7cc52d7eca531e03073196cc262c4b2ea7",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-EFA4CF95F1B2DBADE4AD",
+      "title": "M 1.6 - 23 km NE of King City, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478191",
+      "source_identifier": "urn:earthquake-usgs-gov:nc:75478191",
+      "published_raw": "2026-12-14T16:11:34.684Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "efa4cf95f1b2dbade4ad2a52f55d6dd7963f851be23593d2e4e5be9441c58e07",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-DE0F103DD7EFEFD867EB",
+      "title": "M 1.0 - 16 km SW of La Quinta, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41590024",
+      "source_identifier": "urn:earthquake-usgs-gov:ci:41590024",
+      "published_raw": "2026-12-14T16:04:16.901Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "de0f103dd7efefd867eb67523d738452a0642a74e929116c0493450f3b864e85",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-1FF8A878090E4646C9E5",
+      "title": "M 0.7 - 8 km NW of The Geysers, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478186",
+      "source_identifier": "urn:earthquake-usgs-gov:nc:75478186",
+      "published_raw": "2026-12-14T15:56:24.864Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "1ff8a878090e4646c9e529981293ba7537df311a3cbfccaf56abf5babba2ffe1",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-886201885E9023D7C5E6",
+      "title": "M 1.7 - 34 km SSE of Skwentna, Alaska",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yschit",
+      "source_identifier": "urn:earthquake-usgs-gov:ak:a2026yschit",
+      "published_raw": "2026-12-14T15:23:35.459Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "886201885e9023d7c5e667c80a18c957a65b660f098c83d8a84da848b47e9e36",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-92388FBD1F6D1765BD2A",
+      "title": "M 5.2 - 103 km SE of Vilyuchinsk, Russia",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u64g",
+      "source_identifier": "urn:earthquake-usgs-gov:us:7000u64g",
+      "published_raw": "2026-12-14T15:10:48.040Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "92388fbd1f6d1765bd2a16b37704d5e228866fc844346db7b290eabacdf72991",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-0504BD32B9D82D5BA0A6",
+      "title": "M 0.4 - 5 km E of Valle Vista, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41589952",
+      "source_identifier": "urn:earthquake-usgs-gov:ci:41589952",
+      "published_raw": "2026-12-14T15:05:08.446Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "0504bd32b9d82d5ba0a6f418a959ecb3f80398e83725bfe7523e7280f5c980b4",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-9BA083D5C16413E36910",
+      "title": "M 0.9 - 26 km NW of Ocotillo, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41589976",
+      "source_identifier": "urn:earthquake-usgs-gov:ci:41589976",
+      "published_raw": "2026-12-14T15:04:52.382Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "9ba083d5c16413e369108e08abbf60c3b7fdc51d6dbb58f8c9afaa1e884d9e67",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-C98C19F4C4019B58E279",
+      "title": "M 1.5 - 11 km NW of Pinnacles, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478176",
+      "source_identifier": "urn:earthquake-usgs-gov:nc:75478176",
+      "published_raw": "2026-12-14T15:01:45.040Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "c98c19f4c4019b58e27964bc45bcdf2b2021c882953756b268b7929503bf4808",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-C797A31AB53F606A5EFA",
+      "title": "M 1.0 - 2 km N of Loma Linda, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41590000",
+      "source_identifier": "urn:earthquake-usgs-gov:ci:41590000",
+      "published_raw": "2026-12-14T14:59:14.895Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "c797a31ab53f606a5efa3b1286e6a985e44f4fad0797a6ab6150f8a6a304dad1",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-464B8C333D13C6706715",
+      "title": "M 1.1 - 5 km WNW of Cobb, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478166",
+      "source_identifier": "urn:earthquake-usgs-gov:nc:75478166",
+      "published_raw": "2026-12-14T14:35:09.766Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "464b8c333d13c6706715c6043738f691dd4df40bc78080102ea08a0286329c91",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-8EA467885FC178CFCDA7",
+      "title": "M 1.5 - 82 km W of Salamatof, Alaska",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysaszw",
+      "source_identifier": "urn:earthquake-usgs-gov:ak:a2026ysaszw",
+      "published_raw": "2026-12-14T14:34:55.124Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "8ea467885fc178cfcda7170c097ed79cf82a693b8caa518b7d15d447fb5371c3",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-605B3A4B684D32E97F83",
+      "title": "M 1.3 - 8 km NW of The Geysers, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478161",
+      "source_identifier": "urn:earthquake-usgs-gov:nc:75478161",
+      "published_raw": "2026-12-14T14:34:50.047Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "605b3a4b684d32e97f835e8dda7a64ae9f648ec8a4f3677efeae036eb1f0d3d0",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-09EDC11AFCA6F8F7E1C9",
+      "title": "M 2.1 - 14 km NE of Milford, Utah",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80167736",
+      "source_identifier": "urn:earthquake-usgs-gov:uu:80167736",
+      "published_raw": "2026-12-14T14:29:44.460Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "09edc11afca6f8f7e1c9811063d1878c22afaeb8b439dfe57f1108f3b1471f81",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-BF73B2FB626056025F26",
+      "title": "M 0.7 - 69 km WNW of Tyonek, Alaska",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysaitb",
+      "source_identifier": "urn:earthquake-usgs-gov:ak:a2026ysaitb",
+      "published_raw": "2026-12-14T14:22:43.935Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "bf73b2fb626056025f267ba149ecaf20a4120aa904a574ed15eba44d170da84d",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-5D0E90CFA50D972D50C3",
+      "title": "M 0.7 - 12 km WNW of The Geysers, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478156",
+      "source_identifier": "urn:earthquake-usgs-gov:nc:75478156",
+      "published_raw": "2026-12-14T14:05:43.939Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "5d0e90cfa50d972d50c35e02924f88dbcbda3c20dfac4d761ec3d899f1b2636a",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-50BCC9268BB366AFD52A",
+      "title": "M 1.5 - 13 km NNW of Minto, Alaska",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrywbb",
+      "source_identifier": "urn:earthquake-usgs-gov:ak:a2026yrywbb",
+      "published_raw": "2026-12-14T13:38:43.483Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "50bcc9268bb366afd52a6e151a263b23a9c23f33d6dfb28e43b74f85e5cc22c8",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-33EAC5B6129DBF9ADC4E",
+      "title": "M 0.7 - 65 km WNW of Beluga, Alaska",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yryucv",
+      "source_identifier": "urn:earthquake-usgs-gov:ak:a2026yryucv",
+      "published_raw": "2026-12-14T13:38:03.928Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "33eac5b6129dbf9adc4e16884d95ed38b2988585e1e00d902aea6810b5e03394",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-75EBD3FE765721EF6FB5",
+      "title": "M 0.8 - 1 km NW of Cabazon, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41589968",
+      "source_identifier": "urn:earthquake-usgs-gov:ci:41589968",
+      "published_raw": "2026-12-14T13:33:42.027Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "75ebd3fe765721ef6fb5167a73cc8f7e631f478b264bd576e98b7fdeefb66bdb",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-39CF06FFC1F55D335D82",
+      "title": "M 1.5 - 6 km SW of Muir Beach, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478146",
+      "source_identifier": "urn:earthquake-usgs-gov:nc:75478146",
+      "published_raw": "2026-12-14T13:29:58.688Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "39cf06ffc1f55d335d820e5a4c4c0f6d46c2bb7090219d3811e98829b2739aa1",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-43B04773172089509517",
+      "title": "M 1.8 - 3 km W of Barranquitas, Puerto Rico",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541553",
+      "source_identifier": "urn:earthquake-usgs-gov:pr:71541553",
+      "published_raw": "2026-12-14T13:05:52.630Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "43b047731720895095173b9d1374c11fe5c0a828debe55394cd83b43835266c2",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-DC7598DBF3B1364FE56E",
+      "title": "M 0.4 - 3 km SW of Anza, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41589960",
+      "source_identifier": "urn:earthquake-usgs-gov:ci:41589960",
+      "published_raw": "2026-12-14T12:50:28.851Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "dc7598dbf3b1364fe56eb749f1869cb779b3dfb5ab4c5eb643d531659712e7a5",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-6D5D6E07BA4FD9DA5C58",
+      "title": "M 1.9 - 11 km NE of Willow, Alaska",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrxbuu",
+      "source_identifier": "urn:earthquake-usgs-gov:ak:a2026yrxbuu",
+      "published_raw": "2026-12-14T12:46:00.903Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "6d5d6e07ba4fd9da5c58e94ab3f0a0912dda87cafd41eb4bd3f85ace539c20b2",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-9069D449EA04B950BA8B",
+      "title": "M 1.3 - 0 km NNE of The Geysers, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478141",
+      "source_identifier": "urn:earthquake-usgs-gov:nc:75478141",
+      "published_raw": "2026-12-14T12:43:09.450Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "9069d449ea04b950ba8b2d7a9d5c3852affc7ea787d6c2587359c8c2c9ec4fe1",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-AE37D76F340CAA0BFFCC",
+      "title": "M 1.4 - 10 km W of Clear, Alaska",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrwkid",
+      "source_identifier": "urn:earthquake-usgs-gov:ak:a2026yrwkid",
+      "published_raw": "2026-12-14T12:25:24.407Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "ae37d76f340caa0bffcc33c206e55ef36f610f9870be0f8e8a93298b331374e4",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-F2650FCDD31CE354C3FD",
+      "title": "M 1.1 - 8 km WNW of Cobb, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478136",
+      "source_identifier": "urn:earthquake-usgs-gov:nc:75478136",
+      "published_raw": "2026-12-14T12:20:44.307Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "f2650fcdd31ce354c3fd44f692ed97c46fdc3ea4cc5b498eb1c7a64d824f81e9",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-313AD23DB75FCA08398C",
+      "title": "M 1.0 - 10 km WNW of The Geysers, CA",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478131",
+      "source_identifier": "urn:earthquake-usgs-gov:nc:75478131",
+      "published_raw": "2026-12-14T11:50:28.971Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "313ad23db75fca08398ce3187ce6faeb66f6844dccfb9c12c35986ce4d32666f",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
+      "lead_id": "OKO-LEAD-699792613FB185416E07",
+      "title": "M 4.6 - 31 km NNW of Bima, Indonesia",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u642",
+      "source_identifier": "urn:earthquake-usgs-gov:us:7000u642",
+      "published_raw": "2026-12-14T11:26:13.040Z",
+      "creator_or_author": null,
+      "feed_id": "usgs-earthquakes-week",
+      "feed_name": "USGS Earthquake Hazards Program — All Earthquakes, Past 7 Days",
+      "feed_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
+      "source_class": "government_science_dataset",
+      "domains": [
+        "unexplained_phenomena"
+      ],
+      "first_seen_utc": "2026-12-14T23:50:40Z",
+      "metadata_sha256": "699792613fb185416e0774aed61f451735dc3947da540482aa0cfacb290287ee",
+      "discovery_state": "SOURCE_LOCATED",
+      "review_state": "UNREVIEWED",
+      "truth_assessment": "NOT_ASSESSED",
+      "preservation_note": "Original source remains at source_url. This record preserves discovery metadata and lineage, not the copyrighted article body."
+    },
+    {
       "lead_id": "OKO-LEAD-BB3FF729BBAB5EFD4D5A",
       "title": "M 1.9 - 42 km ENE of Chignik, Alaska",
       "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yruiqp",
@@ -10502,11 +12626,11 @@
       "final_url": "https://www.nasa.gov/news-release/feed/",
       "http_content_type": "application/rss+xml; charset=UTF-8",
       "http_result": "success",
-      "feed_payload_sha256": "e0dd13afc5d17fe6b77f7c5d765809c379c098be89979f4e0a25c413d2780e96",
+      "feed_payload_sha256": "5414b8b9e21cb9adf39a4a5777d91126e68e02fad4434ea1bc41c3e01341b55a",
       "items_discovered": 10,
       "items_limit_reached": false,
       "per_feed_item_limit": 100,
-      "fetched_at_utc": "2026-12-14T11:25:43Z"
+      "fetched_at_utc": "2026-12-14T23:50:38Z"
     },
     {
       "feed_id": "cneos-news",
@@ -10518,7 +12642,7 @@
       "items_discovered": 10,
       "items_limit_reached": false,
       "per_feed_item_limit": 100,
-      "fetched_at_utc": "2026-12-14T11:25:43Z"
+      "fetched_at_utc": "2026-12-14T23:50:38Z"
     },
     {
       "feed_id": "smithsonian-history",
@@ -10530,7 +12654,7 @@
       "items_discovered": 21,
       "items_limit_reached": false,
       "per_feed_item_limit": 100,
-      "fetched_at_utc": "2026-12-14T11:25:43Z"
+      "fetched_at_utc": "2026-12-14T23:50:38Z"
     },
     {
       "feed_id": "smithsonian-science",
@@ -10542,7 +12666,7 @@
       "items_discovered": 18,
       "items_limit_reached": false,
       "per_feed_item_limit": 100,
-      "fetched_at_utc": "2026-12-14T11:25:44Z"
+      "fetched_at_utc": "2026-12-14T23:50:38Z"
     },
     {
       "feed_id": "pew-religion",
@@ -10550,11 +12674,11 @@
       "final_url": "https://www.pewresearch.org/feed/",
       "http_content_type": "application/rss+xml; charset=UTF-8",
       "http_result": "success",
-      "feed_payload_sha256": "b82cb53475fbccf03be8d473b9ff01878a61ed0953b1643b7cfa90dbefae35c9",
+      "feed_payload_sha256": "2664dd2ab0f339f3e31e7b2d025649c75782bc641bfe7a34123d81568bd05d15",
       "items_discovered": 100,
       "items_limit_reached": true,
       "per_feed_item_limit": 100,
-      "fetched_at_utc": "2026-12-14T11:25:45Z"
+      "fetched_at_utc": "2026-12-14T23:50:39Z"
     },
     {
       "feed_id": "arxiv-history-science",
@@ -10566,7 +12690,7 @@
       "items_discovered": 0,
       "items_limit_reached": false,
       "per_feed_item_limit": 100,
-      "fetched_at_utc": "2026-12-14T11:25:45Z"
+      "fetched_at_utc": "2026-12-14T23:50:39Z"
     },
     {
       "feed_id": "arxiv-exoplanets",
@@ -10578,7 +12702,7 @@
       "items_discovered": 22,
       "items_limit_reached": false,
       "per_feed_item_limit": 100,
-      "fetched_at_utc": "2026-12-14T11:25:45Z"
+      "fetched_at_utc": "2026-12-14T23:50:40Z"
     },
     {
       "feed_id": "arxiv-neuroscience",
@@ -10590,7 +12714,7 @@
       "items_discovered": 10,
       "items_limit_reached": false,
       "per_feed_item_limit": 100,
-      "fetched_at_utc": "2026-12-14T11:25:45Z"
+      "fetched_at_utc": "2026-12-14T23:50:40Z"
     },
     {
       "feed_id": "arxiv-ai",
@@ -10602,7 +12726,7 @@
       "items_discovered": 100,
       "items_limit_reached": true,
       "per_feed_item_limit": 100,
-      "fetched_at_utc": "2026-12-14T11:25:45Z"
+      "fetched_at_utc": "2026-12-14T23:50:40Z"
     },
     {
       "feed_id": "arxiv-quantum",
@@ -10614,7 +12738,7 @@
       "items_discovered": 100,
       "items_limit_reached": true,
       "per_feed_item_limit": 100,
-      "fetched_at_utc": "2026-12-14T11:25:45Z"
+      "fetched_at_utc": "2026-12-14T23:50:40Z"
     },
     {
       "feed_id": "usgs-earthquakes-week",
@@ -10622,11 +12746,11 @@
       "final_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
       "http_content_type": "application/atom+xml; charset=utf-8",
       "http_result": "success",
-      "feed_payload_sha256": "2160ad16877aa1038c1540dd83be7fcb4b427f9558b98b6a04af1030d41dcbed",
+      "feed_payload_sha256": "b86b487017a593a62e75a26ee0e317a82daadc8fa1f34baf6cab7f9dbb59300a",
       "items_discovered": 100,
       "items_limit_reached": true,
       "per_feed_item_limit": 100,
-      "fetched_at_utc": "2026-12-14T11:25:46Z"
+      "fetched_at_utc": "2026-12-14T23:50:40Z"
     }
   ],
   "feed_failures": [],
@@ -10641,10 +12765,10 @@
       ],
       "content_type": "text/html; charset=UTF-8",
       "title": "UAP - NASA Science",
-      "content_sha256": "2699ea75eda0d5dc2dc3f20af2a469d9c9c81e13c9a96f19c1dec9142ade564a",
-      "previous_content_sha256": "b4a9568d81d00115ea94fb6aff4616cfffe93bcc09b13a56745436050e50c7c5",
+      "content_sha256": "09c74fd1a331ff683443da86f8fabd9d6d44827791b9d98f43bc2b6de6bad990",
+      "previous_content_sha256": "2699ea75eda0d5dc2dc3f20af2a469d9c9c81e13c9a96f19c1dec9142ade564a",
       "change_state": "CHANGED",
-      "checked_at_utc": "2026-12-14T11:25:46Z",
+      "checked_at_utc": "2026-12-14T23:50:40Z",
       "review_required": true,
       "preservation_note": "Page-change metadata only. This hash is not proof of authorship, authenticity, event occurrence, or truth; inspect and accession the underlying source separately."
     },
@@ -10658,10 +12782,10 @@
       ],
       "content_type": "text/html; charset=UTF-8",
       "title": "Archaeology Magazine",
-      "content_sha256": "72173c19112b6cefc5f8ecae99ca47887b2c87a244a9489a37037223e97ae434",
-      "previous_content_sha256": "7ae8e381c13e1d8ca4bc08d86c2b7488572a507cfc7371f80cc3c950357f49aa",
+      "content_sha256": "57176035f9de7c69b9df24f2fb1f19265e0553ae4fa4137f66a2582a5f28371a",
+      "previous_content_sha256": "72173c19112b6cefc5f8ecae99ca47887b2c87a244a9489a37037223e97ae434",
       "change_state": "CHANGED",
-      "checked_at_utc": "2026-12-14T11:25:48Z",
+      "checked_at_utc": "2026-12-14T23:50:40Z",
       "review_required": true,
       "preservation_note": "Page-change metadata only. This hash is not proof of authorship, authenticity, event occurrence, or truth; inspect and accession the underlying source separately."
     }
