@@ -1,0 +1,32 @@
+{
+  "contract_version": "1.0.0",
+  "integration_name": "AURELLION Observatory Read-only Research Bridge",
+  "status": "DESIGN_READY_NOT_CONNECTED",
+  "purpose": "Permit AURELLION to retrieve approved Observatory discovery metadata and source references without modifying canonical records.",
+  "access_mode": "read_only",
+  "allowed_operations": [
+    "list_reviewed_discoveries",
+    "get_discovery_by_accession",
+    "list_domain_taxonomy",
+    "list_public_source_references",
+    "read_pyramid_crosswalk"
+  ],
+  "denied_operations": [
+    "create_record",
+    "update_record",
+    "delete_record",
+    "promote_evidence_state",
+    "edit_source_registry",
+    "write_to_review_branch",
+    "fetch_private_or_restricted_sources",
+    "retrieve_secrets"
+  ],
+  "eligible_data": "Only records explicitly marked public and approved for AURELLION access. Exclude personal witness data, restricted Indigenous knowledge, sensitive coordinates, private source URLs, and unreviewed leads unless separately authorized.",
+  "review_gate": "Every returned discovery must include accession_id, review state, source lineage, limitations, and revision history. AURELLION may propose an annotation in a separate draft channel; a human curator must approve any canonical change.",
+  "authentication": "Use the platform's approved secret manager and least-privilege read-only credential. Never place tokens in repository files, browser code, logs, prompts, or this contract.",
+  "transport": "HTTPS only. Validate caller identity, allowed repository/ref/path, response schema, and request rate. No arbitrary URL fetching or open proxy behavior.",
+  "audit": "Log caller, timestamp, requested accession, decision, and response digest without logging secrets or unnecessary personal data.",
+  "failure_behavior": "Fail closed on authentication, authorization, schema, or provenance failure. Return explicit unavailable/denied states; never synthesize records.",
+  "source_permissions": "Respect source licenses, robots/access terms, consent, cultural protocols, copyright, privacy, and geographic safety restrictions.",
+  "next_step": "Implement a server-side adapter only after the AURELLION service endpoint, authentication mechanism, approved hosting environment, and credential scope are explicitly confirmed."
+}
