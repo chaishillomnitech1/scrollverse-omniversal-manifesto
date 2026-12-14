@@ -1,6 +1,6 @@
 {
   "archive_id": "OKO-FEED-INGEST-2026-12-14",
-  "generated_at_utc": "2026-12-14T23:57:26Z",
+  "generated_at_utc": "2026-12-14T23:58:32Z",
   "collector_version": "1.0.0",
   "registry_version": "1.1.0",
   "record_type": "discovery_leads_not_verified_findings",
@@ -12689,11 +12689,11 @@
       "final_url": "https://www.nasa.gov/news-release/feed/",
       "http_content_type": "application/rss+xml; charset=UTF-8",
       "http_result": "success",
-      "feed_payload_sha256": "5414b8b9e21cb9adf39a4a5777d91126e68e02fad4434ea1bc41c3e01341b55a",
+      "feed_payload_sha256": "9295423ac0a10d6626a12c0d09cc32315face5e3dabf2d0777e1d6ff5f62e556",
       "items_discovered": 10,
       "items_limit_reached": false,
       "per_feed_item_limit": 100,
-      "fetched_at_utc": "2026-12-14T23:57:24Z"
+      "fetched_at_utc": "2026-12-14T23:58:28Z"
     },
     {
       "feed_id": "cneos-news",
@@ -12705,7 +12705,7 @@
       "items_discovered": 10,
       "items_limit_reached": false,
       "per_feed_item_limit": 100,
-      "fetched_at_utc": "2026-12-14T23:57:24Z"
+      "fetched_at_utc": "2026-12-14T23:58:29Z"
     },
     {
       "feed_id": "smithsonian-history",
@@ -12717,7 +12717,7 @@
       "items_discovered": 21,
       "items_limit_reached": false,
       "per_feed_item_limit": 100,
-      "fetched_at_utc": "2026-12-14T23:57:24Z"
+      "fetched_at_utc": "2026-12-14T23:58:29Z"
     },
     {
       "feed_id": "smithsonian-science",
@@ -12729,7 +12729,7 @@
       "items_discovered": 18,
       "items_limit_reached": false,
       "per_feed_item_limit": 100,
-      "fetched_at_utc": "2026-12-14T23:57:24Z"
+      "fetched_at_utc": "2026-12-14T23:58:29Z"
     },
     {
       "feed_id": "pew-religion",
@@ -12741,7 +12741,7 @@
       "items_discovered": 100,
       "items_limit_reached": true,
       "per_feed_item_limit": 100,
-      "fetched_at_utc": "2026-12-14T23:57:25Z"
+      "fetched_at_utc": "2026-12-14T23:58:30Z"
     },
     {
       "feed_id": "arxiv-history-science",
@@ -12753,7 +12753,7 @@
       "items_discovered": 0,
       "items_limit_reached": false,
       "per_feed_item_limit": 100,
-      "fetched_at_utc": "2026-12-14T23:57:25Z"
+      "fetched_at_utc": "2026-12-14T23:58:30Z"
     },
     {
       "feed_id": "arxiv-exoplanets",
@@ -12765,7 +12765,7 @@
       "items_discovered": 22,
       "items_limit_reached": false,
       "per_feed_item_limit": 100,
-      "fetched_at_utc": "2026-12-14T23:57:25Z"
+      "fetched_at_utc": "2026-12-14T23:58:30Z"
     },
     {
       "feed_id": "arxiv-neuroscience",
@@ -12777,7 +12777,7 @@
       "items_discovered": 10,
       "items_limit_reached": false,
       "per_feed_item_limit": 100,
-      "fetched_at_utc": "2026-12-14T23:57:25Z"
+      "fetched_at_utc": "2026-12-14T23:58:30Z"
     },
     {
       "feed_id": "arxiv-ai",
@@ -12789,7 +12789,7 @@
       "items_discovered": 100,
       "items_limit_reached": true,
       "per_feed_item_limit": 100,
-      "fetched_at_utc": "2026-12-14T23:57:26Z"
+      "fetched_at_utc": "2026-12-14T23:58:30Z"
     },
     {
       "feed_id": "arxiv-quantum",
@@ -12801,7 +12801,7 @@
       "items_discovered": 100,
       "items_limit_reached": true,
       "per_feed_item_limit": 100,
-      "fetched_at_utc": "2026-12-14T23:57:26Z"
+      "fetched_at_utc": "2026-12-14T23:58:30Z"
     },
     {
       "feed_id": "usgs-earthquakes-week",
@@ -12809,11 +12809,11 @@
       "final_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.atom",
       "http_content_type": "application/atom+xml; charset=utf-8",
       "http_result": "success",
-      "feed_payload_sha256": "d09d0e8efe9324ced32b30d4a12a90ad15e1c0fa2c1c1df17630b3027e7d8084",
+      "feed_payload_sha256": "d4e7ed784f4c3e2a32f5002171ca73c06c9ecc06e40db07f7a8f4715d11050d9",
       "items_discovered": 100,
       "items_limit_reached": true,
       "per_feed_item_limit": 100,
-      "fetched_at_utc": "2026-12-14T23:57:26Z"
+      "fetched_at_utc": "2026-12-14T23:58:31Z"
     }
   ],
   "feed_failures": [],
@@ -12828,10 +12828,10 @@
       ],
       "content_type": "text/html; charset=UTF-8",
       "title": "UAP - NASA Science",
-      "content_sha256": "7588d24dd5bcff9e9c3afd671a6ce8363fb7c79a4ceeb2819f4aa6b40c9b2842",
-      "previous_content_sha256": "09c74fd1a331ff683443da86f8fabd9d6d44827791b9d98f43bc2b6de6bad990",
+      "content_sha256": "3a2f8ab1df1ef8e99eb705d87aaf1e321db2396e6040f0b623816735684e357e",
+      "previous_content_sha256": "7588d24dd5bcff9e9c3afd671a6ce8363fb7c79a4ceeb2819f4aa6b40c9b2842",
       "change_state": "CHANGED",
-      "checked_at_utc": "2026-12-14T23:57:26Z",
+      "checked_at_utc": "2026-12-14T23:58:31Z",
       "review_required": true,
       "preservation_note": "Page-change metadata only. This hash is not proof of authorship, authenticity, event occurrence, or truth; inspect and accession the underlying source separately."
     },
@@ -12845,11 +12845,11 @@
       ],
       "content_type": "text/html; charset=UTF-8",
       "title": "Archaeology Magazine",
-      "content_sha256": "57176035f9de7c69b9df24f2fb1f19265e0553ae4fa4137f66a2582a5f28371a",
+      "content_sha256": "15c64543bad12c102fece42a0b2041c2babf17b6a208b091f7ccc07b059b3e81",
       "previous_content_sha256": "57176035f9de7c69b9df24f2fb1f19265e0553ae4fa4137f66a2582a5f28371a",
-      "change_state": "UNCHANGED",
-      "checked_at_utc": "2026-12-14T23:57:26Z",
-      "review_required": false,
+      "change_state": "CHANGED",
+      "checked_at_utc": "2026-12-14T23:58:32Z",
+      "review_required": true,
       "preservation_note": "Page-change metadata only. This hash is not proof of authorship, authenticity, event occurrence, or truth; inspect and accession the underlying source separately."
     }
   ],
