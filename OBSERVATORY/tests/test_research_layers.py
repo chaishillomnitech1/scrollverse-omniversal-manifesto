@@ -52,7 +52,7 @@ class ResearchLayerContractTests(unittest.TestCase):
         self.assertIn("create_record", self.aurellion["denied_operations"])
         self.assertIn("update_record", self.aurellion["denied_operations"])
         self.assertIn("fail closed", self.aurellion["failure_behavior"].lower())
-        self.assertEqual(self.aurellion["status"], "DESIGN_READY_NOT_CONNECTED")
+        self.assertEqual(self.aurellion["status"], "ALLOWLISTED_READ_ONLY_NOT_CONNECTED")
 
     def test_expanded_sensitive_sources_are_manual_review_only(self):
         pages = {x["id"]: x for x in self.sources["monitored_pages"]}
