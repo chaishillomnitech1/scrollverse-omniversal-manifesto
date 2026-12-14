@@ -48,6 +48,24 @@ jobs:
           python -m unittest discover -s OBSERVATORY/tests -v
           python -m json.tool OBSERVATORY/SOURCES.json > /dev/null
           python -m json.tool OBSERVATORY/INGEST-LEAD.schema.json > /dev/null
+          python -m json.tool OBSERVATORY/DISCOVERY-RECORD.schema.json > /dev/null
+          python -m json.tool OBSERVATORY/discoveries/index.json > /dev/null
+          python -m json.tool OBSERVATORY/pyramids/index.json > /dev/null
+          python -m json.tool OBSERVATORY/integrations/AURELLION-READ-ONLY-CONTRACT.json > /dev/null
+          python -m json.tool OBSERVATORY/SOURCES.json > /dev/null
+
+      - name: Validate Atlas JavaScript syntax
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          html = Path("OBSERVATORY/atlas/index.html").read_text(encoding="utf-8")
+          start = html.rfind("<script>")
+          end = html.rfind("</script>")
+          if start < 0 or end <= start:
+              raise SystemExit("Atlas script block not found")
+          Path("/tmp/observatory-atlas.js").write_text(html[start + 8:end], encoding="utf-8")
+          PY
+          node --check /tmp/observatory-atlas.js
 
       - name: Prepare persistent source-review branch
         if: github.event_name != 'pull_request'
