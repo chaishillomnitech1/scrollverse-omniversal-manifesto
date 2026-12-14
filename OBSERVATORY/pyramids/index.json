@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at_utc": "2026-12-14T00:00:00Z",
+  "records": [
+    {
+      "id": "PYR-LIVING-PYRAMID",
+      "title": "THE LIVING PYRAMID",
+      "repository": "scrollverse-platform",
+      "path": "artifacts/the-living-pyramid/",
+      "url": "https://github.com/chaishillomnitech1/scrollverse-platform/tree/main/artifacts/the-living-pyramid",
+      "artifact_state": "committed_digital_monument",
+      "provenance_commit": "5dae5200e6fe5b1bb931968b088e43e98c05600e",
+      "historical_context": "ScrollVerse chronicle and doctrine on interoperability, preservation, and independent intelligence.",
+      "geographic_origin": {
+        "place_description": null,
+        "latitude": null,
+        "longitude": null,
+        "precision": "unknown",
+        "sensitive_location": false
+      },
+      "research_links": [
+        "knowledge preservation",
+        "AI interoperability",
+        "digital archives"
+      ],
+      "recovery_state": "located_and_committed",
+      "notes": "Digital artifact; not a physical geographic pyramid."
+    },
+    {
+      "id": "PYR-ATLANTIS-CITY-CONVERGENCE",
+      "title": "Atlantis City Convergence",
+      "repository": "scrollwave",
+      "path": "src/data.ts",
+      "url": "https://github.com/chaishillomnitech1/scrollwave/blob/main/src/data.ts",
+      "artifact_state": "user_supplied_catalog_entry",
+      "provenance_commit": "f64c622a046ef2e4f7f54996a90c93e0f1839497",
+      "historical_context": "Catalog entry token ID 107, 852 Hz label and supplied Gemini share. The source share and underlying bytes remain to be independently recovered.",
+      "geographic_origin": {
+        "place_description": null,
+        "latitude": null,
+        "longitude": null,
+        "precision": "unknown",
+        "sensitive_location": false
+      },
+      "research_links": [
+        "Atlantis traditions",
+        "digital art provenance",
+        "frequency claim assessment"
+      ],
+      "recovery_state": "catalogued_source_recovery_pending",
+      "notes": "Do not infer an archaeological location from the Atlantis title."
+    },
+    {
+      "id": "PYR-MOHENJO-DARO-NODE-06",
+      "title": "Node-06 Mohenjo-Daro geodetic pyramid blueprint",
+      "repository": "digital-brotherhood-covenant",
+      "path": "blueprints-geodetic-pyramids/node-06-mohenjo-daro.json",
+      "url": "https://github.com/chaishillomnitech1/digital-brotherhood-covenant/blob/main/blueprints-geodetic-pyramids/node-06-mohenjo-daro.json",
+      "artifact_state": "committed_technical_blueprint",
+      "provenance_blob": "0794165ebd69655bff7505034b6feb9507e45109",
+      "historical_context": "Blueprint associates a proposed digital/geodetic node with the Indus Valley Civilization site. Its own coordinates and LIVE label are blueprint assertions, not independently verified site placement or operation.",
+      "geographic_origin": {
+        "place_description": "Mohenjo-daro archaeological region; blueprint association only",
+        "latitude": null,
+        "longitude": null,
+        "precision": "unknown",
+        "sensitive_location": true
+      },
+      "research_links": [
+        "Indus Valley archaeology",
+        "geodesy",
+        "network architecture"
+      ],
+      "recovery_state": "blueprint_located_claims_unverified",
+      "notes": "No coordinates are plotted. Verify any physical-site coordinate against authoritative archaeological sources and assess location sensitivity first."
+    },
+    {
+      "id": "PYR-ABUNDANTIA-IX",
+      "title": "Abundantia Ix Digital Pyramids",
+      "repository": "scrollverse-web-app",
+      "path": "client/src/lib/sourceCollections.ts; scripts/source-seeds/oct12-historical-catalog.json",
+      "url": "https://github.com/chaishillomnitech1/scrollverse-web-app",
+      "artifact_state": "historical_catalog_title",
+      "provenance_commit": "d8ce881e1945df6d605cbfd0ae30c1328ad11395",
+      "historical_context": "Catalog ID title-dc1277858ca5. Original HTML body or media was not included in the inspected title export.",
+      "geographic_origin": {
+        "place_description": null,
+        "latitude": null,
+        "longitude": null,
+        "precision": "unknown",
+        "sensitive_location": false
+      },
+      "research_links": [
+        "digital artifact recovery",
+        "archive provenance"
+      ],
+      "recovery_state": "original_artifact_not_yet_located",
+      "notes": "Title record only; do not represent as recovered media."
+    },
+    {
+      "id": "PYR-ATLANTIS-CUTAWAY",
+      "title": "Atlantis City Pyramid Cutaway",
+      "repository": "scrollverse-web-app",
+      "path": "client/src/lib/sourceCollections.ts",
+      "url": "https://github.com/chaishillomnitech1/scrollverse-web-app/blob/main/client/src/lib/sourceCollections.ts",
+      "artifact_state": "historical_catalog_title",
+      "provenance_commit": "d8ce881e1945df6d605cbfd0ae30c1328ad11395",
+      "historical_context": "Catalog ID title-702c1219b513. Underlying HTML or media requires a separate recovery accession.",
+      "geographic_origin": {
+        "place_description": null,
+        "latitude": null,
+        "longitude": null,
+        "precision": "unknown",
+        "sensitive_location": false
+      },
+      "research_links": [
+        "digital artifact recovery",
+        "Atlantis cultural history"
+      ],
+      "recovery_state": "original_artifact_not_yet_located",
+      "notes": "Title record only; not a verified physical site."
+    }
+  ],
+  "policy": "This crosswalk preserves original repository identities and differentiates committed artifacts, blueprints, user-supplied catalog entries, and unrecovered titles. No location is inferred from a title or blueprint association."
+}

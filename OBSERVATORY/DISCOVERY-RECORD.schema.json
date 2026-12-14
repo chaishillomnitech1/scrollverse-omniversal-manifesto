@@ -193,6 +193,19 @@
             "unknown"
           ]
         },
+        "coordinate_source_reference": {
+          "type": ["string", "null"],
+          "format": "uri",
+          "description": "HTTPS source directly supporting the coordinate, not merely the event narrative."
+        },
+        "coordinate_method": {
+          "type": ["string", "null"],
+          "description": "How the location was georeferenced, including datum or uncertainty when available."
+        },
+        "coordinate_recorded_at_utc": {
+          "type": ["string", "null"],
+          "format": "date-time"
+        },
         "sensitive_location": {
           "type": "boolean",
           "default": false

@@ -1,0 +1,7 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at_utc": "2026-12-14T00:00:00Z",
+  "record_count": 0,
+  "records": [],
+  "policy": "Only human-reviewed discovery records are listed here. Source leads remain in the separate daily ingestion archive. A record is eligible for map display only when review.domain_review_status is complete, coordinates are sourced, precision is not unknown, and sensitive_location is false. Empty is intentional until reviewed accessions exist."
+}
